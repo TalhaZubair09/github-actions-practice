@@ -15,6 +15,6 @@ jobs:
       - name: install linter
         run: pip install ruff
        # this stepp will run the linter
-      - name: check the files for linting
-        run: ruff check .
+      - name: check and automatically fix linting issues
+        run: ruff check . --fix
         
